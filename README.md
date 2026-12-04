@@ -74,7 +74,7 @@
   <img src="https://raw.githubusercontent.com/Brahim-semlali/Brahim-Semlali/main/profile/streak.svg" alt="GitHub Streak"/>
 </p>
 
-<p align="center"><sub>Generated daily via GitHub Actions, including private contributions.</sub></p>
+<p align="center"><sub>Generated daily via GitHub Actions, including private contributions .</sub></p>
 
 ---
 
