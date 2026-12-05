@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-- 🎓 Master's student in Information Systems Engineering — Cadi Ayyad University, Marrakech
+- 🎓 Master's student in Information Systems Engineering — Cadi Ayyad University, Marrakech 
 - 💻 Full-stack developer, comfortable across **Java, JavaScript/TypeScript, Python**
 - 🌱 Currently expanding my skills in DevOps and cloud computing
 - 🗣️ Arabic , French, English
