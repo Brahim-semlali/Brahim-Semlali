@@ -1,5 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:6366f1,100:0d1117&height=180&section=header&text=Brahim%20Semlali&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Master's%20ISI%20%40%20Cadi%20Ayyad&descAlignY=58&descSize=15&descColor=94a3b8&animation=fadeIn)
 
+
 <p align="center">
   <a href="https://www.linkedin.com/in/brahim-semlali-891742351/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
